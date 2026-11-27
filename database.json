@@ -1,0 +1,5012 @@
+{
+  "version": "2026.11",
+  "weightBasis": "每人每餐，食材为生重可食部，谷物及面条为干重；饮品按毫升，鸡蛋不含壳，鱼肉不含骨。熟重随吸水、烹饪而变化。",
+  "sources": [
+    {
+      "title": "国家卫健委：成人高血压、高脂血症食养指南（2023）",
+      "url": "https://www.nhc.gov.cn/sps/c100088/202301/f01895a06c5349ef999f25da833c166d.shtml"
+    },
+    {
+      "title": "中国营养学会：中国居民膳食指南（2022）平衡膳食八准则",
+      "url": "https://dg.cnsoc.org/article/04/J4-AsD_DR3OLQMnHG0-jZA.html"
+    },
+    {
+      "title": "国家卫健委：健康饮食、合理膳食（2025）",
+      "url": "https://www.nhc.gov.cn/sps/c100088/202505/6b7a718abd4848e8a3e98fc561a8858b.shtml"
+    },
+    {
+      "title": "GitHub HowToCook：已检索的菜式资源，未直接导入其配方或营养结论",
+      "url": "https://github.com/Anduin2017/HowToCook"
+    }
+  ],
+  "meals": [
+    {
+      "id": "b01",
+      "type": "早餐",
+      "name": "燕麦粥 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "燕麦粥",
+          "ingredients": [
+            {
+              "name": "燕麦片",
+              "grams": 45,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 15,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "小米煮软后加入燕麦片再煮5分钟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b02",
+      "type": "早餐",
+      "name": "小米南瓜粥 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "小米南瓜粥",
+          "ingredients": [
+            {
+              "name": "小米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜切小块与小米加水煮至软烂。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b03",
+      "type": "早餐",
+      "name": "玉米面窝头 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "玉米面窝头",
+          "ingredients": [
+            {
+              "name": "玉米面",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加水和酵母揉匀，发酵后整形，水开蒸20分钟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b04",
+      "type": "早餐",
+      "name": "全麦小馒头 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "全麦小馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "温水和面发酵至两倍，整形醒发后蒸20分钟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b05",
+      "type": "早餐",
+      "name": "红薯燕麦粥 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "红薯燕麦粥",
+          "ingredients": [
+            {
+              "name": "燕麦片",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯切小块先煮软，加入燕麦煮熟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b06",
+      "type": "早餐",
+      "name": "荞麦小饼 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "荞麦小饼",
+          "ingredients": [
+            {
+              "name": "荞麦粉",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "加水调稠糊，用不粘锅和本餐分配的油小火两面烙熟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b07",
+      "type": "早餐",
+      "name": "山药小米粥 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "山药小米粥",
+          "ingredients": [
+            {
+              "name": "小米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "山药",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "山药去皮切块，与小米同煮至软熟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b08",
+      "type": "早餐",
+      "name": "二米稠粥 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "二米稠粥",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "两种米淘洗，加水煮成稠粥。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b09",
+      "type": "早餐",
+      "name": "玉米燕麦粥 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "玉米燕麦粥",
+          "ingredients": [
+            {
+              "name": "玉米粒",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦片",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒煮熟，加燕麦片再煮5分钟。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b10",
+      "type": "早餐",
+      "name": "杂粮发糕 · 水煮鸡蛋",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "杂粮发糕",
+          "ingredients": [
+            {
+              "name": "玉米面",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加水酵母拌稠糊，发酵后水开蒸25分钟，不加糖。"
+        },
+        {
+          "name": "水煮鸡蛋",
+          "ingredients": [
+            {
+              "name": "鸡蛋可食部",
+              "grams": 50,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "蛋洗净煮至蛋白蛋黄凝固。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b11",
+      "type": "早餐",
+      "name": "燕麦粥 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "燕麦粥",
+          "ingredients": [
+            {
+              "name": "燕麦片",
+              "grams": 45,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 15,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "小米煮软后加入燕麦片再煮5分钟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b12",
+      "type": "早餐",
+      "name": "小米南瓜粥 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "小米南瓜粥",
+          "ingredients": [
+            {
+              "name": "小米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜切小块与小米加水煮至软烂。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b13",
+      "type": "早餐",
+      "name": "玉米面窝头 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "玉米面窝头",
+          "ingredients": [
+            {
+              "name": "玉米面",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加水和酵母揉匀，发酵后整形，水开蒸20分钟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b14",
+      "type": "早餐",
+      "name": "全麦小馒头 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "全麦小馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "温水和面发酵至两倍，整形醒发后蒸20分钟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b15",
+      "type": "早餐",
+      "name": "红薯燕麦粥 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "红薯燕麦粥",
+          "ingredients": [
+            {
+              "name": "燕麦片",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯切小块先煮软，加入燕麦煮熟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b16",
+      "type": "早餐",
+      "name": "荞麦小饼 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "荞麦小饼",
+          "ingredients": [
+            {
+              "name": "荞麦粉",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "加水调稠糊，用不粘锅和本餐分配的油小火两面烙熟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b17",
+      "type": "早餐",
+      "name": "山药小米粥 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "山药小米粥",
+          "ingredients": [
+            {
+              "name": "小米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "山药",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "山药去皮切块，与小米同煮至软熟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b18",
+      "type": "早餐",
+      "name": "二米稠粥 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "二米稠粥",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 30,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "两种米淘洗，加水煮成稠粥。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b19",
+      "type": "早餐",
+      "name": "玉米燕麦粥 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "玉米燕麦粥",
+          "ingredients": [
+            {
+              "name": "玉米粒",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦片",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒煮熟，加燕麦片再煮5分钟。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "b20",
+      "type": "早餐",
+      "name": "杂粮发糕 · 温拌北豆腐",
+      "minutes": 25,
+      "dishes": [
+        {
+          "name": "杂粮发糕",
+          "ingredients": [
+            {
+              "name": "玉米面",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加水酵母拌稠糊，发酵后水开蒸25分钟，不加糖。"
+        },
+        {
+          "name": "温拌北豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 100,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            }
+          ],
+          "method": "豆腐煮透，压碎拌入本餐分配的油盐。"
+        },
+        {
+          "name": "清烫时蔬",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "洗净后焯熟，沥水，不加额外酱料。"
+        }
+      ],
+      "oil": 3,
+      "salt": 0.5
+    },
+    {
+      "id": "l01",
+      "type": "午餐",
+      "name": "清蒸鲈鱼 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "清蒸鲈鱼",
+          "ingredients": [
+            {
+              "name": "鲈鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉加姜，上锅蒸熟透，挑净鱼刺，不淋蒸鱼豉油。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l02",
+      "type": "午餐",
+      "name": "香菇蒸鸡 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "香菇蒸鸡",
+          "ingredients": [
+            {
+              "name": "去皮鸡腿肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 50,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "切小块拌姜，铺香菇，蒸20分钟以上，确认中心熟透。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l03",
+      "type": "午餐",
+      "name": "西芹牛肉 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "西芹牛肉",
+          "ingredients": [
+            {
+              "name": "瘦牛肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "西芹",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "牛肉切薄片，热锅用本餐分配的油炒熟，加入西芹翻炒至熟。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l04",
+      "type": "午餐",
+      "name": "番茄炖豆腐 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "番茄炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "番茄",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "番茄切块炒出汁，加豆腐和少量水焖8分钟。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l05",
+      "type": "午餐",
+      "name": "虾仁蒸豆腐 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "虾仁蒸豆腐",
+          "ingredients": [
+            {
+              "name": "虾仁",
+              "grams": 60,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "北豆腐",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "虾仁去虾线，铺豆腐加姜，蒸10至15分钟至熟透。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l06",
+      "type": "午餐",
+      "name": "冬瓜瘦肉 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "冬瓜瘦肉",
+          "ingredients": [
+            {
+              "name": "瘦猪肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "冬瓜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "肉切片先煮熟，加冬瓜炖软，不用浓汤块。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l07",
+      "type": "午餐",
+      "name": "彩椒鸡丁 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "彩椒鸡丁",
+          "ingredients": [
+            {
+              "name": "鸡胸肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "彩椒",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "鸡丁用少量水焖熟，再用本餐分配的油与彩椒炒熟。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l08",
+      "type": "午餐",
+      "name": "香菇豆腐煲 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "香菇豆腐煲",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 70,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "豆腐、香菇切块，加水炖10分钟，用葱姜提味。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l09",
+      "type": "午餐",
+      "name": "清蒸鳕鱼 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "清蒸鳕鱼",
+          "ingredients": [
+            {
+              "name": "鳕鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉解冻后加姜蒸12至15分钟至熟透，检查鱼刺。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l10",
+      "type": "午餐",
+      "name": "白菜炖豆腐 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "白菜炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "大白菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "白菜切段，加豆腐和水炖软，出锅前用分配的盐调味。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l11",
+      "type": "午餐",
+      "name": "清蒸鲈鱼 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "清蒸鲈鱼",
+          "ingredients": [
+            {
+              "name": "鲈鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉加姜，上锅蒸熟透，挑净鱼刺，不淋蒸鱼豉油。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l12",
+      "type": "午餐",
+      "name": "香菇蒸鸡 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "香菇蒸鸡",
+          "ingredients": [
+            {
+              "name": "去皮鸡腿肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 50,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "切小块拌姜，铺香菇，蒸20分钟以上，确认中心熟透。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l13",
+      "type": "午餐",
+      "name": "西芹牛肉 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "西芹牛肉",
+          "ingredients": [
+            {
+              "name": "瘦牛肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "西芹",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "牛肉切薄片，热锅用本餐分配的油炒熟，加入西芹翻炒至熟。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l14",
+      "type": "午餐",
+      "name": "番茄炖豆腐 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "番茄炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "番茄",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "番茄切块炒出汁，加豆腐和少量水焖8分钟。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l15",
+      "type": "午餐",
+      "name": "虾仁蒸豆腐 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "虾仁蒸豆腐",
+          "ingredients": [
+            {
+              "name": "虾仁",
+              "grams": 60,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "北豆腐",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "虾仁去虾线，铺豆腐加姜，蒸10至15分钟至熟透。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l16",
+      "type": "午餐",
+      "name": "冬瓜瘦肉 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "冬瓜瘦肉",
+          "ingredients": [
+            {
+              "name": "瘦猪肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "冬瓜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "肉切片先煮熟，加冬瓜炖软，不用浓汤块。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l17",
+      "type": "午餐",
+      "name": "彩椒鸡丁 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "彩椒鸡丁",
+          "ingredients": [
+            {
+              "name": "鸡胸肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "彩椒",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "鸡丁用少量水焖熟，再用本餐分配的油与彩椒炒熟。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l18",
+      "type": "午餐",
+      "name": "香菇豆腐煲 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "香菇豆腐煲",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 70,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "豆腐、香菇切块，加水炖10分钟，用葱姜提味。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l19",
+      "type": "午餐",
+      "name": "清蒸鳕鱼 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "清蒸鳕鱼",
+          "ingredients": [
+            {
+              "name": "鳕鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉解冻后加姜蒸12至15分钟至熟透，检查鱼刺。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l20",
+      "type": "午餐",
+      "name": "白菜炖豆腐 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "白菜炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "大白菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "白菜切段，加豆腐和水炖软，出锅前用分配的盐调味。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l21",
+      "type": "午餐",
+      "name": "清蒸鲈鱼 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "清蒸鲈鱼",
+          "ingredients": [
+            {
+              "name": "鲈鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉加姜，上锅蒸熟透，挑净鱼刺，不淋蒸鱼豉油。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l22",
+      "type": "午餐",
+      "name": "香菇蒸鸡 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "香菇蒸鸡",
+          "ingredients": [
+            {
+              "name": "去皮鸡腿肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 50,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "切小块拌姜，铺香菇，蒸20分钟以上，确认中心熟透。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l23",
+      "type": "午餐",
+      "name": "西芹牛肉 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "西芹牛肉",
+          "ingredients": [
+            {
+              "name": "瘦牛肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "西芹",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "牛肉切薄片，热锅用本餐分配的油炒熟，加入西芹翻炒至熟。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l24",
+      "type": "午餐",
+      "name": "番茄炖豆腐 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "番茄炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "番茄",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "番茄切块炒出汁，加豆腐和少量水焖8分钟。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l25",
+      "type": "午餐",
+      "name": "虾仁蒸豆腐 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "虾仁蒸豆腐",
+          "ingredients": [
+            {
+              "name": "虾仁",
+              "grams": 60,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "北豆腐",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "虾仁去虾线，铺豆腐加姜，蒸10至15分钟至熟透。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l26",
+      "type": "午餐",
+      "name": "冬瓜瘦肉 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "冬瓜瘦肉",
+          "ingredients": [
+            {
+              "name": "瘦猪肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "冬瓜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "肉切片先煮熟，加冬瓜炖软，不用浓汤块。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l27",
+      "type": "午餐",
+      "name": "彩椒鸡丁 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "彩椒鸡丁",
+          "ingredients": [
+            {
+              "name": "鸡胸肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "彩椒",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "鸡丁用少量水焖熟，再用本餐分配的油与彩椒炒熟。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l28",
+      "type": "午餐",
+      "name": "香菇豆腐煲 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "香菇豆腐煲",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 70,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "豆腐、香菇切块，加水炖10分钟，用葱姜提味。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l29",
+      "type": "午餐",
+      "name": "清蒸鳕鱼 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "清蒸鳕鱼",
+          "ingredients": [
+            {
+              "name": "鳕鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉解冻后加姜蒸12至15分钟至熟透，检查鱼刺。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "l30",
+      "type": "午餐",
+      "name": "白菜炖豆腐 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "白菜炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "大白菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "白菜切段，加豆腐和水炖软，出锅前用分配的盐调味。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 8,
+      "salt": 1.2
+    },
+    {
+      "id": "d01",
+      "type": "晚餐",
+      "name": "清蒸鲈鱼 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "清蒸鲈鱼",
+          "ingredients": [
+            {
+              "name": "鲈鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉加姜，上锅蒸熟透，挑净鱼刺，不淋蒸鱼豉油。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d02",
+      "type": "晚餐",
+      "name": "香菇蒸鸡 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "香菇蒸鸡",
+          "ingredients": [
+            {
+              "name": "去皮鸡腿肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 50,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "切小块拌姜，铺香菇，蒸20分钟以上，确认中心熟透。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d03",
+      "type": "晚餐",
+      "name": "西芹牛肉 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "西芹牛肉",
+          "ingredients": [
+            {
+              "name": "瘦牛肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "西芹",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "牛肉切薄片，热锅用本餐分配的油炒熟，加入西芹翻炒至熟。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d04",
+      "type": "晚餐",
+      "name": "番茄炖豆腐 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "番茄炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "番茄",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "番茄切块炒出汁，加豆腐和少量水焖8分钟。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d05",
+      "type": "晚餐",
+      "name": "虾仁蒸豆腐 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "虾仁蒸豆腐",
+          "ingredients": [
+            {
+              "name": "虾仁",
+              "grams": 60,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "北豆腐",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "虾仁去虾线，铺豆腐加姜，蒸10至15分钟至熟透。"
+        },
+        {
+          "name": "菠菜胡萝卜",
+          "ingredients": [
+            {
+              "name": "菠菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "胡萝卜",
+              "grams": 60,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "菠菜先焯水，胡萝卜切丝炒软，再合炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d06",
+      "type": "晚餐",
+      "name": "冬瓜瘦肉 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "冬瓜瘦肉",
+          "ingredients": [
+            {
+              "name": "瘦猪肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "冬瓜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "肉切片先煮熟，加冬瓜炖软，不用浓汤块。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d07",
+      "type": "晚餐",
+      "name": "彩椒鸡丁 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "彩椒鸡丁",
+          "ingredients": [
+            {
+              "name": "鸡胸肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "彩椒",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "鸡丁用少量水焖熟，再用本餐分配的油与彩椒炒熟。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d08",
+      "type": "晚餐",
+      "name": "香菇豆腐煲 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "香菇豆腐煲",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 70,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "豆腐、香菇切块，加水炖10分钟，用葱姜提味。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d09",
+      "type": "晚餐",
+      "name": "清蒸鳕鱼 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "清蒸鳕鱼",
+          "ingredients": [
+            {
+              "name": "鳕鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉解冻后加姜蒸12至15分钟至熟透，检查鱼刺。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d10",
+      "type": "晚餐",
+      "name": "白菜炖豆腐 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "白菜炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "大白菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "白菜切段，加豆腐和水炖软，出锅前用分配的盐调味。"
+        },
+        {
+          "name": "醋溜圆白菜",
+          "ingredients": [
+            {
+              "name": "圆白菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "无盐米醋",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "圆白菜切丝炒熟，出锅前加无盐米醋提味。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d11",
+      "type": "晚餐",
+      "name": "清蒸鲈鱼 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "清蒸鲈鱼",
+          "ingredients": [
+            {
+              "name": "鲈鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉加姜，上锅蒸熟透，挑净鱼刺，不淋蒸鱼豉油。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d12",
+      "type": "晚餐",
+      "name": "香菇蒸鸡 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "香菇蒸鸡",
+          "ingredients": [
+            {
+              "name": "去皮鸡腿肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 50,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "切小块拌姜，铺香菇，蒸20分钟以上，确认中心熟透。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d13",
+      "type": "晚餐",
+      "name": "西芹牛肉 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "西芹牛肉",
+          "ingredients": [
+            {
+              "name": "瘦牛肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "西芹",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "牛肉切薄片，热锅用本餐分配的油炒熟，加入西芹翻炒至熟。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d14",
+      "type": "晚餐",
+      "name": "番茄炖豆腐 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "番茄炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "番茄",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "番茄切块炒出汁，加豆腐和少量水焖8分钟。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d15",
+      "type": "晚餐",
+      "name": "虾仁蒸豆腐 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "虾仁蒸豆腐",
+          "ingredients": [
+            {
+              "name": "虾仁",
+              "grams": 60,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "北豆腐",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "虾仁去虾线，铺豆腐加姜，蒸10至15分钟至熟透。"
+        },
+        {
+          "name": "小白菜木耳",
+          "ingredients": [
+            {
+              "name": "小白菜",
+              "grams": 150,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "鲜木耳",
+              "grams": 30,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "使用新鲜木耳，洗净切小片，与小白菜炒熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d16",
+      "type": "晚餐",
+      "name": "冬瓜瘦肉 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "冬瓜瘦肉",
+          "ingredients": [
+            {
+              "name": "瘦猪肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "冬瓜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "肉切片先煮熟，加冬瓜炖软，不用浓汤块。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d17",
+      "type": "晚餐",
+      "name": "彩椒鸡丁 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "彩椒鸡丁",
+          "ingredients": [
+            {
+              "name": "鸡胸肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "彩椒",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "鸡丁用少量水焖熟，再用本餐分配的油与彩椒炒熟。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d18",
+      "type": "晚餐",
+      "name": "香菇豆腐煲 · 二米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "二米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "淘洗后加水，用电饭煲煮熟，焖10分钟。"
+        },
+        {
+          "name": "香菇豆腐煲",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 70,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "豆腐、香菇切块，加水炖10分钟，用葱姜提味。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d19",
+      "type": "晚餐",
+      "name": "清蒸鳕鱼 · 全麦馒头",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "全麦馒头",
+          "ingredients": [
+            {
+              "name": "全麦面粉",
+              "grams": 35,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "小麦面粉",
+              "grams": 40,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "酵母",
+              "grams": 1,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "加温水揉面，发酵至两倍大，整形后二次醒发，水开蒸20分钟。"
+        },
+        {
+          "name": "清蒸鳕鱼",
+          "ingredients": [
+            {
+              "name": "鳕鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉解冻后加姜蒸12至15分钟至熟透，检查鱼刺。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d20",
+      "type": "晚餐",
+      "name": "白菜炖豆腐 · 玉米杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "玉米杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "玉米粒",
+              "grams": 70,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "玉米粒和大米加水煮至软熟。"
+        },
+        {
+          "name": "白菜炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "大白菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "白菜切段，加豆腐和水炖软，出锅前用分配的盐调味。"
+        },
+        {
+          "name": "蒸南瓜配青菜",
+          "ingredients": [
+            {
+              "name": "南瓜",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "青菜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "南瓜蒸软，青菜焯熟，拌本餐分配的油。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d21",
+      "type": "晚餐",
+      "name": "清蒸鲈鱼 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "清蒸鲈鱼",
+          "ingredients": [
+            {
+              "name": "鲈鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉加姜，上锅蒸熟透，挑净鱼刺，不淋蒸鱼豉油。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d22",
+      "type": "晚餐",
+      "name": "香菇蒸鸡 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "香菇蒸鸡",
+          "ingredients": [
+            {
+              "name": "去皮鸡腿肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 50,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "切小块拌姜，铺香菇，蒸20分钟以上，确认中心熟透。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d23",
+      "type": "晚餐",
+      "name": "西芹牛肉 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "西芹牛肉",
+          "ingredients": [
+            {
+              "name": "瘦牛肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "西芹",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "牛肉切薄片，热锅用本餐分配的油炒熟，加入西芹翻炒至熟。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d24",
+      "type": "晚餐",
+      "name": "番茄炖豆腐 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "番茄炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "番茄",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "番茄切块炒出汁，加豆腐和少量水焖8分钟。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d25",
+      "type": "晚餐",
+      "name": "虾仁蒸豆腐 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "虾仁蒸豆腐",
+          "ingredients": [
+            {
+              "name": "虾仁",
+              "grams": 60,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "北豆腐",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "虾仁去虾线，铺豆腐加姜，蒸10至15分钟至熟透。"
+        },
+        {
+          "name": "蒜香西兰花",
+          "ingredients": [
+            {
+              "name": "西兰花",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "西兰花切小朵焯熟，用本餐分配的油和蒜翻拌。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d26",
+      "type": "晚餐",
+      "name": "冬瓜瘦肉 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "冬瓜瘦肉",
+          "ingredients": [
+            {
+              "name": "瘦猪肉",
+              "grams": 70,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "冬瓜",
+              "grams": 100,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "肉切片先煮熟，加冬瓜炖软，不用浓汤块。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d27",
+      "type": "晚餐",
+      "name": "彩椒鸡丁 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "彩椒鸡丁",
+          "ingredients": [
+            {
+              "name": "鸡胸肉",
+              "grams": 80,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "彩椒",
+              "grams": 80,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "鸡丁用少量水焖熟，再用本餐分配的油与彩椒炒熟。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d28",
+      "type": "晚餐",
+      "name": "香菇豆腐煲 · 红薯米饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "红薯米饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 55,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "红薯",
+              "grams": 80,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "红薯去皮切块，和大米一起煮熟。"
+        },
+        {
+          "name": "香菇豆腐煲",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "鲜香菇",
+              "grams": 70,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "豆腐、香菇切块，加水炖10分钟，用葱姜提味。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d29",
+      "type": "晚餐",
+      "name": "清蒸鳕鱼 · 荞麦面",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "荞麦面",
+          "ingredients": [
+            {
+              "name": "无盐荞麦干面",
+              "grams": 75,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "沸水煮至熟透，捞出，配菜拌匀，不另加酱料。"
+        },
+        {
+          "name": "清蒸鳕鱼",
+          "ingredients": [
+            {
+              "name": "鳕鱼净肉",
+              "grams": 90,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "生姜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "鱼肉解冻后加姜蒸12至15分钟至熟透，检查鱼刺。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    },
+    {
+      "id": "d30",
+      "type": "晚餐",
+      "name": "白菜炖豆腐 · 燕麦杂粮饭",
+      "minutes": 30,
+      "dishes": [
+        {
+          "name": "燕麦杂粮饭",
+          "ingredients": [
+            {
+              "name": "大米",
+              "grams": 50,
+              "unit": "克",
+              "category": "粮食薯类"
+            },
+            {
+              "name": "燕麦米",
+              "grams": 25,
+              "unit": "克",
+              "category": "粮食薯类"
+            }
+          ],
+          "method": "燕麦米提前浸泡，与大米一起煮软。"
+        },
+        {
+          "name": "白菜炖豆腐",
+          "ingredients": [
+            {
+              "name": "北豆腐",
+              "grams": 150,
+              "unit": "克",
+              "category": "肉蛋豆奶"
+            },
+            {
+              "name": "大白菜",
+              "grams": 120,
+              "unit": "克",
+              "category": "蔬菜水果"
+            }
+          ],
+          "method": "白菜切段，加豆腐和水炖软，出锅前用分配的盐调味。"
+        },
+        {
+          "name": "清炒油麦菜",
+          "ingredients": [
+            {
+              "name": "油麦菜",
+              "grams": 180,
+              "unit": "克",
+              "category": "蔬菜水果"
+            },
+            {
+              "name": "大蒜",
+              "grams": 5,
+              "unit": "克",
+              "category": "调味品"
+            }
+          ],
+          "method": "洗净切段，少油快炒至熟。"
+        }
+      ],
+      "oil": 7,
+      "salt": 1.2
+    }
+  ]
+}
